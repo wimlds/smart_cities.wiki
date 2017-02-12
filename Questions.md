@@ -3,16 +3,19 @@ Below are questions that the organizers found interesting. Please use these samp
 In parenthesis, we've provided a link to a suggested dataset that you can use to answer the question. You may also wish to consider other datasets for another perspective or complementary information.
 
 # Describe the Dents
-1.
-2.
-3.
+
+1. A
+2. B
+3. C
 
 # Model the Mayhem
-1.
-2.
-3.
+
+1. D
+2. E
+3. F
 
 # Clean the Chaos
-1.
-2.
-3.
+
+1. G
+2. H
+3. I
