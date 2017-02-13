@@ -4,5 +4,5 @@ Welcome to the smart_cities wiki!
 + [Find out about data sources](https://github.com/WiMLDS/smart_cities/wiki/Data-Sources)
 + [Dataset download links](https://github.com/WiMLDS/smart_cities/wiki/Dataset-download-links)
 + [Interacting with datasets in MySQL](https://github.com/WiMLDS/smart_cities/wiki/Interacting-with-datasets-in-MySQL)
-+ MySQL dataset descriptions
++ [MySQL dataset descriptions](https://github.com/WiMLDS/smart_cities/wiki/MySQL-dataset-descriptions)
 + Share your data story and results on Hackpad
