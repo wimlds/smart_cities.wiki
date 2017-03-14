@@ -3,7 +3,7 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
    * sparcs_2013
    * sparcs_2014
 
-+ [Zillow’s]: (https://www.zillow.com/research/data/#rental-data) median rent reports by neighborhood and zip code
++ [Zillow’s]:(https://www.zillow.com/research/data/#rental-data) median rent reports by neighborhood and zip code
    * median_rents_neighborhood_1br
    * median_rents_neighborhood_2br
    * median_rents_neighborhood_studio
@@ -11,7 +11,7 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
    * median_rents_zipcode_2br
    * median_rents_zipcode_studio
 
-+ [MIT street safety score data]: (http://streetscore.media.mit.edu/data.html)
++ MIT street safety score [data]:(http://streetscore.media.mit.edu/data.html)
    * mit_streetscore
 
 + [Liquor](https://data.ny.gov/Economic-Development/Liquor-Authority-Quarterly-List-of-Active-Licenses/hrvs-fxs2/data) and [Tobacco](https://health.data.ny.gov/Health/Active-Retail-Tobacco-Vendors/9ma3-vsuk) licenses limited to Local Health Unit = NYC:
