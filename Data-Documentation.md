@@ -1,4 +1,4 @@
-# SPARCS(https://health.data.ny.gov/en/browse?q=SPARCS)
+# SPARCS (https://health.data.ny.gov/en/browse?q=SPARCS)
 
 Hospital inpatient discharges. When you open the dataset on the website you can access the definitions of each variables directly.
 
