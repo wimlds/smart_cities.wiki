@@ -49,10 +49,12 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
 
 + [Highway length by zip code](https://nyu.carto.com/u/fb55/tables/nyc_zipcode_highway/public)
 
-+ [Census data - 2000 and 2010]
++ [Census data 2000 and 2010]
 
 + [NYC Parks]
 
 + [MTA Open Data](http://web.mta.info/developers/developer-data-terms.html#data) This data will be used for the cleaning track and is not available via SQL. It can be downloaded directly from source.
+
++ [NYPD crime statistics](http://www.nyc.gov/html/nypd/html/analysis_and_planning/historical_nyc_crime_data.shtml)
 
 + [Uber](https://movement.uber.com/cities)
