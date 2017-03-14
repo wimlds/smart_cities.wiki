@@ -3,7 +3,7 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
    * sparcs_2013
    * sparcs_2014
 
-+ [Zillow’s median rent reports by neighborhood and zip code]: (https://www.zillow.com/research/data/#rental-data)
++ [Zillow’s]: (https://www.zillow.com/research/data/#rental-data) median rent reports by neighborhood and zip code
    * median_rents_neighborhood_1br
    * median_rents_neighborhood_2br
    * median_rents_neighborhood_studio
