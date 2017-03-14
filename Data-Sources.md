@@ -1,11 +1,59 @@
-+ [Uber](https://movement.uber.com/cities)
-+ [SPARCS 2013 and 2014](https://health.data.ny.gov/en/browse?q=SPARCS) Table names:
-1. sparcs_2013
-2. sparcs_2014
+Here is a list of the data sets we'll be using for the hack day. In the bullet points below each source of data you can find the associated table names you can use for querying:
+
++ [SPARCS 2013 and 2014](https://health.data.ny.gov/en/browse?q=SPARCS)
+   * sparcs_2013
+   * sparcs_2014
+
++ [Zillow’s median rent reports by neighborhood and zip code]: (https://www.zillow.com/research/data/#rental-data)
+   * median_rents_neighborhood_1br
+   * median_rents_neighborhood_2br
+   * median_rents_neighborhood_studio
+   * median_rents_zipcode_1br
+   * median_rents_zipcode_2br
+   * median_rents_zipcode_studio
+
++ [MIT street safety score data]: (http://streetscore.media.mit.edu/data.html)
+   * mit_streetscore
+
++ [Liquor](https://data.ny.gov/Economic-Development/Liquor-Authority-Quarterly-List-of-Active-Licenses/hrvs-fxs2/data) and [Tobacco](https://health.data.ny.gov/Health/Active-Retail-Tobacco-Vendors/9ma3-vsuk) licenses limited to Local Health Unit = NYC:
+   * liquor_licenses
+   * tobacco_vendors
 
 + [311 Complaint Data](https://nycopendata.socrata.com/Social-Services/311-Service-Requests-from-2010-to-Present/erm2-nwe9)
+   * 311_service_requests
 
-+ [] (https://www.zillow.com/research/data/#rental-data)
-+ Census Data
++ [Citibike] (https://www.citibikenyc.com/system-data):
+   * citibike_stations
+   * citibike_trips
+
 + [TLC Trip Data](http://www.nyc.gov/html/tlc/html/about/trip_record_data.shtml)
+   * tlc_fhv_trips_2015
+   * tlc_fhv_trips_2016
+   * tlc_green_trips_2013
+   * tlc_green_trips_2014
+   * tlc_green_trips_2015
+   * tlc_green_trips_2016
+   * tlc_yellow_trips_2009
+   * tlc_yellow_trips_2010
+   * tlc_yellow_trips_2011
+   * tlc_yellow_trips_2012
+   * tlc_yellow_trips_2013
+   * tlc_yellow_trips_2014
+   * tlc_yellow_trips_2015
+   * tlc_yellow_trips_2016
+
++ Tree Census:
+   * tree_census_1995
+   * tree_census_2005
+   * tree_census_2015
+   * tree_species 
+
++ [Highway length by zip code] (https://nyu.carto.com/u/fb55/tables/nyc_zipcode_highway/public)
+
++ [Census data - 2000 and 2010]
+
++ [NYC Parks]
+
 + [MTA Open Data](http://web.mta.info/developers/developer-data-terms.html#data)
+
++ [Uber](https://movement.uber.com/cities)
