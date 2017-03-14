@@ -45,7 +45,7 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
    * [tree_census_1995](https://data.cityofnewyork.us/Environment/1995-Street-Tree-Census/kyad-zm4j)
    * [tree_census_2005](https://data.cityofnewyork.us/Environment/2005-Street-Tree-Census/29bw-z7pj)
    * [tree_census_2015](https://data.cityofnewyork.us/Environment/2015-Street-Tree-Census-Tree-Data/uvpi-gqnh)
-   * tree_species 
+   * [tree_species](https://www.nycgovparks.org/trees/street-tree-planting/species-list) 
 
 + [Highway length by zip code](https://nyu.carto.com/u/fb55/tables/nyc_zipcode_highway/public)
 
