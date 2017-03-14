@@ -11,7 +11,7 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
    * median_rents_zipcode_2br
    * median_rents_zipcode_studio
 
-+ MIT street safety score[data](http://streetscore.media.mit.edu/data.html)
++ MIT [street safety score data](http://streetscore.media.mit.edu/data.html)
    * mit_streetscore
 
 + [Liquor](https://data.ny.gov/Economic-Development/Liquor-Authority-Quarterly-List-of-Active-Licenses/hrvs-fxs2/data) and [Tobacco](https://health.data.ny.gov/Health/Active-Retail-Tobacco-Vendors/9ma3-vsuk) licenses limited to Local Health Unit = NYC:
