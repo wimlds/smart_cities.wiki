@@ -1,5 +1,4 @@
 Here is a list of the data sets we'll be using for the hack day. In the bullet points below each source of data you can find the associated table names you can use for querying:
-
 + [SPARCS 2013 and 2014](https://health.data.ny.gov/en/browse?q=SPARCS)
    * sparcs_2013
    * sparcs_2014
