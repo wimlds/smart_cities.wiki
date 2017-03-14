@@ -6,3 +6,6 @@ All Patient Refined Diagnosis Related Groups and Major Diagnostics Category (APR
 
 The Emergency Department Indicator is set based on the submitted revenue codes. If the record contained an emergency department revenue code of 045X, the indicator is set to Y, otherwise it will be N.
 
+Table | #records
+------|---------
+sparcs_2013|2,418,874
