@@ -1,4 +1,4 @@
-Here is a list of the data sets we'll be using for the hack day. In the bullet points below each source of data you can find the associated table names you can use for querying:
+Here is a list of the data sets we'll be using for the hack day. In the bullet points below each source of data you can find the associated SQL table names you can use for querying:
 + [SPARCS 2013 and 2014](https://health.data.ny.gov/en/browse?q=SPARCS)
    * sparcs_2013
    * sparcs_2014
@@ -53,6 +53,6 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
 
 + [NYC Parks]
 
-+ [MTA Open Data](http://web.mta.info/developers/developer-data-terms.html#data)
++ [MTA Open Data](http://web.mta.info/developers/developer-data-terms.html#data) This data will be used for the cleaning track and is not available via SQL. It can be downloaded directly from source.
 
 + [Uber](https://movement.uber.com/cities)
