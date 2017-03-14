@@ -22,7 +22,7 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
 + [311 Complaint Data](https://nycopendata.socrata.com/Social-Services/311-Service-Requests-from-2010-to-Present/erm2-nwe9)
    * 311_service_requests
 
-+ [Citibike] (https://www.citibikenyc.com/system-data):
++ [Citibike](https://www.citibikenyc.com/system-data):
    * citibike_stations
    * citibike_trips
 
@@ -48,7 +48,7 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
    * tree_census_2015
    * tree_species 
 
-+ [Highway length by zip code] (https://nyu.carto.com/u/fb55/tables/nyc_zipcode_highway/public)
++ [Highway length by zip code](https://nyu.carto.com/u/fb55/tables/nyc_zipcode_highway/public)
 
 + [Census data - 2000 and 2010]
 
