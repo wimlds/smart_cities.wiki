@@ -6,7 +6,7 @@ All Patient Refined Diagnosis Related Groups and Major Diagnostics Category (APR
 
 The Emergency Department Indicator is set based on the submitted revenue codes. If the record contained an emergency department revenue code of 045X, the indicator is set to Y, otherwise it will be N.
 
-Table | #records
+Table | # records
 ------|---------
 sparcs_2013|2,418,874
 sparcs_2014|2,365,208
@@ -18,17 +18,9 @@ Mind that the three data sets are different from each other, so if you want to m
 
 # [311 Complaints](https://nycopendata.socrata.com/Social-Services/311-Service-Requests-from-2010-to-Present/erm2-nwe9)
 
-Table | #records
-------|---------
-311_service_requests|14,800,000
-sparcs_2014|2,365,208
-
-Table | #records | #columns
-------|---------
-311_service_requests|14,800,000|53
-
-
 Table | # records | # columns
-------|---------
-311_service_requests| 14,800,000 | 53
+------|-----------|-----------
+311_service_requests|14,800,000
+sparcs_2014|2,365,208|53
+
 
