@@ -14,7 +14,7 @@ To download 10 rows from the MIT Streetscore dataset to your local machine you r
 from pandas.io.gbq import read_gbq
 
 project = "spheric-crow-161317"
-sample_query = "select * from `smart_cities_data.mit_streetscore` limit 10"
+sample_query = "SELECT * FROM `smart_cities_data.mit_streetscore` LIMIT 10"
 
 df = read_gbq(query=sample_query, project_id=project, dialect='standard')
 ```
