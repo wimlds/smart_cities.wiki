@@ -2,7 +2,7 @@ We have stored all the data on Google Cloud and will be using google's BigQuery 
 * smart_cities_data, or
 * bigquery-public-data.new_york
 
-Check out here or the documentation pages for the data sources for the exact table name. 
+Check out [here](https://github.com/WiMLDS/smart_cities/wiki/Data-Sources) or the documentation pages of each data source for the exact table name. 
 
 ## Python
 To access the data though Python, you will first need to:
