@@ -1,0 +1,3 @@
+Data about NYC trees were collected three times: in [1995](https://data.cityofnewyork.us/Environment/1995-Street-Tree-Census/kyad-zm4j), [2005](https://data.cityofnewyork.us/Environment/2005-Street-Tree-Census/29bw-z7pj) and [2015](https://data.cityofnewyork.us/Environment/2015-Street-Tree-Census-Tree-Data/uvpi-gqnh). When you access each data set you will be able to download its detailed description in a .pdf format. They all contain longitude, latitude, zip code and some basic info about the trees (species, diameter, who collected the data, health etc). The one from 2015 is most detailed.
+
+Mind that the three data sets are different from each other, so if you want to merge them pay attention to the labels etc.
