@@ -48,7 +48,7 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
    * ``` `bigquery-public-data.new_york.tree_census_2015` ```
    * ``` `bigquery-public-data.new_york.tree_species` ```
 
-+ Highway length by zip code [[Source: OpenStreetMap][Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Highway-Lengths)]
++ Highway length by zip code [[Source](https://www.openstreetmap.us/)][Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Highway-Lengths)]
     * ``` `smart_cities_data.RoadLenghtByZIP` ```
 
 + [Census data 2000 and 2010]
