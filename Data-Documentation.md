@@ -17,11 +17,7 @@ Data about NYC trees were collected three times: in [1995](https://data.cityofne
 Mind that the three data sets are different from each other, so if you want to merge them pay attention to the labels etc.
 
 # [311 Complaints](https://nycopendata.socrata.com/Social-Services/311-Service-Requests-from-2010-to-Present/erm2-nwe9)
-Check out the link for it contains a data dictionary with descriptions of all columns as well as samples of the data. Things you can look out for are complaint location, city agency addressing the issue and resolution.
 
-Table | # records | # columns
-------|-----------|-----------
-311_service_requests|14,800,000|53
 
 
 
