@@ -57,6 +57,4 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
 
 + NYPD Crime Statistics [[Source](http://www.nyc.gov/html/nypd/html/analysis_and_planning/historical_nyc_crime_data.shtml), [Documentation](https://github.com/WiMLDS/smart_cities/wiki/Data-Doc:-NYPD-Crime-Stats)]
 
-+ Uber [[Source](https://movement.uber.com/cities), [Documentation](https://github.com/WiMLDS/smart_cities/wiki/Data-Doc:-Uber)]
-
 + [MTA Turnsiles](http://web.mta.info/developers/developer-data-terms.html#data) will be used for the cleaning track and is not available via SQL. It can be downloaded directly from source.
