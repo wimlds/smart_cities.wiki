@@ -59,3 +59,8 @@ Abortion_Edit_Indicator | String
 Emergency_Department_Indicator | String
 Total_Charges | Float
 Total_Costs | Float
+
+Table | # records
+------|---------
+sparcs_2013|2,418,874
+sparcs_2014|2,365,208
