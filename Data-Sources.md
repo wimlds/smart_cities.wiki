@@ -48,14 +48,14 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
    * ``` `bigquery-public-data.new_york.tree_census_2015` ```
    * ``` `bigquery-public-data.new_york.tree_species` ```
 
-+ Highway length by zip code [[Source](https://www.openstreetmap.us/)[Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Highway-Lengths)]
++ Highway length by zip code [[Source](https://www.openstreetmap.us/), [Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Highway-Lengths)]
     * ``` `smart_cities_data.RoadLenghtByZIP` ```
 
 + [Census data 2000 and 2010]
 
 + [NYC Parks]
 
-+ NYPD Crime Statistics [[Source](http://www.nyc.gov/html/nypd/html/analysis_and_planning/historical_nyc_crime_data.shtml)
++ NYPD Crime Statistics [[Source](http://www.nyc.gov/html/nypd/html/analysis_and_planning/historical_nyc_crime_data.shtml), 
 [Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-NYPD-Crime-Stats.md)]
     * ``` `smart_cities_data.NYPC_crime_stats_2000_2015` ``` 
 
