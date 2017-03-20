@@ -62,8 +62,6 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
     * ``` `smart_cities_data.IncomeCensus00NYC_metadata` ``` 
     * ``` `smart_cities_data.IncomeCensus10NYC_metadata` ``` 
 
-+ [NYC Parks]
-
 + NYPD Crime Statistics [[Source](http://www.nyc.gov/html/nypd/html/analysis_and_planning/historical_nyc_crime_data.shtml), 
 [Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-NYPD-Crime-Stats.md)]
     * ``` `smart_cities_data.NYPC_crime_stats_2000_2015` ``` 
