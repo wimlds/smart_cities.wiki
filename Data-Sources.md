@@ -51,7 +51,16 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
 + Highway length by zip code [[Source](https://www.openstreetmap.us/), [Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Highway-Lengths)]
     * ``` `smart_cities_data.RoadLenghtByZIP` ```
 
-+ [Census data 2000 and 2010]
++ Census data (2000 and 2010) [[Source](https://factfinder.census.gov), [Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-USA-Census)]
+
+    * ``` `smart_cities_data.census00NYC` ``` 
+    * ``` `smart_cities_data.census10NYC` ``` 
+    * ``` `smart_cities_data.IncomeCensus00NYC` ``` 
+    * ``` `smart_cities_data.IncomeCensus10NYC` ``` 
+    * ``` `smart_cities_data.census00NYC_metadata` ``` 
+    * ``` `smart_cities_data.census10NYC_metadata` ``` 
+    * ``` `smart_cities_data.IncomeCensus00NYC_metadata` ``` 
+    * ``` `smart_cities_data.IncomeCensus10NYC_metadata` ``` 
 
 + [NYC Parks]
 
