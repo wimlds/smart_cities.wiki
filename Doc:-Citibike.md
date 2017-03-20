@@ -1,18 +1,18 @@
-Two tables are provided for CitiBike data. One for trip data and one for station data.
 
-Table Paths:
+CitiBike provides trip and station data. The trip data goes back to 2013 and records trip (locations, times) and user (sex, age) information. You can read about their methodology [here](https://www.citibikenyc.com/system-data). Trips less than 60 seconds and staff testing trips are removed by CitiBike. The original [source](https://s3.amazonaws.com/tripdata/index.html) provides a host of tables. These original tables have been aggregated into one table detailed below.
+
+CitiBike also publishes real-time system data in [General Bikeshare Feed Specification](https://github.com/NABSA/gbfs/blob/master/gbfs.md) about stations. The table provided on BigQuery aggregates data from station_information,
+station_status, and vendor specific data indicated with the prefix [eightd](https://github.com/NABSA/gbfs/issues/3).
+
+A blog about some basic queries using BigQuery can be found [here](https://cloud.google.com/blog/big-data/2016/12/analyzing-nyc-biking-data-with-google-bigqueryxport AWS_DEFAULT_REGION=us-east-1|us-west-1|us-west-2|eu-central-1|eu-west-1|ap-southeast-1|ap-southeast-2|ap-northeast-1|sa-east-1)
+
+#### Table Paths:
 * ``` `bigquery-public-data.new_york.citibike_trips` ```
    * Shape: 33319019 rows, 15 columns
 * ``` `bigquery-public-data.new_york.citibike_stations` ```
    * Shape: 664 rows, 18 columns
 
-TRIPS
-
-CitiBike provides trip data going back to 2013 (locations, times) and user (sex, age) information. You can read about their methodology [here](https://www.citibikenyc.com/system-data). Trips less than 60 seconds and staff testing trips are removed by CitiBike. The original [source](https://s3.amazonaws.com/tripdata/index.html) provides a host of tables. These original tables have been aggregated into one table:
-
-* ``` `bigquery-public-data.new_york.citibike_trips` ```
-   * Shape: 33319019 rows, 15 columns
-
+#### Trips
 Column Name | Explanation
 -----------|------------
 tripduration | integer in seconds
@@ -31,14 +31,7 @@ usertype | string (customer = 24-hr or 7-day pass, subscriber = annual member)
 birth_year | float
 gender | string of female, male, unknown
 
-STATIONS
-
-* ``` `bigquery-public-data.new_york.citibike_stations` ```
-   * Shape: 664 rows, 18 columns
-
-CitiBike also publishes real-time system data in [General Bikeshare Feed Specification](https://github.com/NABSA/gbfs/blob/master/gbfs.md). This table aggregates data from station_information,
-station_status, and vendor specific data indicated with the prefix [eightd](https://github.com/NABSA/gbfs/issues/3).
-
+#### Stations
 Column Name | Explanation
 -----------|------------
 station_id | integer, unique identifier of a station
@@ -60,6 +53,4 @@ last_reported | integer POSIX timestamp, indicates last time this station report
 eightd_has_available_keys | bool, indicates if there is a bike key despenser at the station
 eightd_has_key_dispenser | bool, indicates if there are bike keys remaining at the station
 
-
-A blog about some basic queries using BigQuery can be found [here](https://cloud.google.com/blog/big-data/2016/12/analyzing-nyc-biking-data-with-google-bigqueryxport AWS_DEFAULT_REGION=us-east-1|us-west-1|us-west-2|eu-central-1|eu-west-1|ap-southeast-1|ap-southeast-2|ap-northeast-1|sa-east-1)
 
