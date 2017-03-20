@@ -4,7 +4,7 @@ CitiBike provides trip and station data. The trip data goes back to 2013 and rec
 CitiBike also publishes real-time system data in [General Bikeshare Feed Specification](https://github.com/NABSA/gbfs/blob/master/gbfs.md) about stations. The table provided on BigQuery aggregates data from station_information,
 station_status, and vendor specific data indicated with the prefix [eightd](https://github.com/NABSA/gbfs/issues/3).
 
-A blog about some basic queries using BigQuery can be found [here](https://cloud.google.com/blog/big-data/2016/12/analyzing-nyc-biking-data-with-google-bigqueryxport AWS_DEFAULT_REGION=us-east-1|us-west-1|us-west-2|eu-central-1|eu-west-1|ap-southeast-1|ap-southeast-2|ap-northeast-1|sa-east-1)
+A blog about some basic analyses can be found [here](https://cloud.google.com/blog/big-data/2016/12/analyzing-nyc-biking-data-with-google-bigqueryxport).
 
 #### Table Paths:
 * ``` `bigquery-public-data.new_york.citibike_trips` ```
