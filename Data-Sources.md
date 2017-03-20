@@ -68,7 +68,7 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
 
 + [MTA Turnsiles](http://web.mta.info/developers/developer-data-terms.html#data) will be used for the cleaning track and is not available via SQL. It can be downloaded directly from source.
 
-+ Shape files - some shapefiles and geojson files are collected in this repository:
++ Shape files - some shapefiles and geojson files are collected in this repository. [Here](https://github.com/WiMLDS/smart_cities/blob/master/UsingShapeFiles.ipynb) is a quick tutprial on how to use them:
     * [NYC Park Properties](https://github.com/WiMLDS/smart_cities/blob/master/NYC_shapefiles/Parks%20Properties.geojson)
     * [NYC Police Precincts](https://github.com/WiMLDS/smart_cities/blob/master/NYC_shapefiles/Police%20Precincts.zip)
    * [NYC ZIP codes](https://github.com/WiMLDS/smart_cities/blob/master/NYC_shapefiles/ZIP_CODE_040114.zip)
