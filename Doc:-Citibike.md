@@ -1,7 +1,7 @@
 
 CitiBike provides trip and station data. The trip data goes back to 2013 and records trip (locations, times) and user (sex, age) information. You can read about their methodology [here](https://www.citibikenyc.com/system-data). Trips less than 60 seconds and staff testing trips are removed by CitiBike. The original [source](https://s3.amazonaws.com/tripdata/index.html) provides a host of tables. These original tables have been aggregated into one table detailed below.
 
-CitiBike also publishes real-time system stationd data in [General Bikeshare Feed Specification](https://github.com/NABSA/gbfs/blob/master/gbfs.md) format. The table provided on BigQuery aggregates data from station_information,
+CitiBike also publishes real-time system station data in [General Bikeshare Feed Specification](https://github.com/NABSA/gbfs/blob/master/gbfs.md) format. The table provided aggregates data from schemas station_information,
 station_status, and vendor specific data indicated with the prefix [eightd](https://github.com/NABSA/gbfs/issues/3).
 
 A blog about some basic analyses can be found [here](https://cloud.google.com/blog/big-data/2016/12/analyzing-nyc-biking-data-with-google-bigqueryxport).
