@@ -40,17 +40,17 @@ short_name | string, short name or other type of identifer as used by the data p
 latitude | float, WGS 84 in decimal degrees
 longitude | float, WGS 84 in decimal degrees
 region_id | integer, ID of the region of station 2 regions 70 or 71
-rental_methods | string, array of enumerables container payment methods. all are KEY,CREDITCARD
+rental_methods | string, array of enumerables containing payment methods. all are KEY,CREDITCARD
 capacity | integer, number of total docking points, both available and unavailable
-num_bikes_available | integer, number bikes available for rental
+num_bikes_available | integer, number of bikes available for rental
 num_bikes_disabled | integer, number of disabled bikes
 num_docks_available | integer, number of docks accepting bike returns
 num_docks_disabled | integer, number of empty but disabled docks
 is_installed | bool, is the station currently on the street
-is_renting | bool, is the station currently renting bikes (even if empty and no bikes are available)
-is_returning | bool, is the station accepting bike returns (even if full)
-last_reported | integer POSIX timestamp, indicates last time this station reported its status to the backedn
-eightd_has_available_keys | bool, indicates if there is a bike key despenser at the station
-eightd_has_key_dispenser | bool, indicates if there are bike keys remaining at the station
+is_renting | bool, is the station currently renting bikes (even if it is empty and no bikes are available)
+is_returning | bool, is the station accepting bike returns (even if it is full and can't accept bikes, but would if not full)
+last_reported | integer POSIX timestamp, indicates last time this station reported its status to the backend
+eightd_has_available_keys | bool, indicates if there are bike keys remaining at the station
+eightd_has_key_dispenser | bool, indicates if there is a bike key dispenser at the station
 
 
