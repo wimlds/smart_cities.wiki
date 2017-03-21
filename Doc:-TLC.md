@@ -39,8 +39,7 @@ store_and_fwd_flag   | String 	This flag indicates whether the trip record was h
 dropoff_longitude	| Float	 	Longitude where the meter was disengaged.
 dropoff_latitude	| Float	 	Latitude where the meter was disengaged
 payment_type   | String 	A numeric code signifying how the passenger paid for the trip. 1= Credit card 2= Cash 3= No charge 4= Dispute 5= Unknown 6= Voided trip
-fare_amount	FLOAT	NULLABLE	
-The time-and-distance fare calculated by the meter
+fare_amount	| Float	 	The time-and-distance fare calculated by the meter
 extra	| Float	 	Miscellaneous extras and surcharges. Currently, this only includes the $0.50 and $1 rush hour and overnight charges.
 mta_tax	| Float	 	$0.50 MTA tax that is automatically triggered based on the metered rate in use
 tip_amount	| Float	 	Tip amount – This field is automatically populated for credit card tips. Cash tips are not included.
