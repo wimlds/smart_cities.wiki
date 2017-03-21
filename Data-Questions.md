@@ -1,25 +1,26 @@
+
 Below are questions that the organizers found interesting. Please use these samples as inspiration for the question(s) you want to explore! We've separated the questions by track, but don't let that cramp your creativity!
 
 In parenthesis, we've provided a link to a suggested dataset that you can use to answer the question. You may also wish to consider other datasets for another perspective or complementary information.
 
 # Describe the Dents
 
-1. What subway stations/lines are the most used? What are their peaktimes?
-2. Visualize the trends of different subway card uses. For example, are there peak times for student card use?
-3. Based on building permits and 311 calls, where might building construction be taking place that is not permitted or is out of scope of what has been permitted? 
-4. Deep dive into Uber and TLC data - Is Uber serving the outer bouroughs more than Taxis? Are there differences in peak ride times? 
-5. What is the density of tabacco and liquor licences near parks and schools?
+1. What subway stations/lines are the most used? What are their peaktimes? ([MTA Turnstiles](http://web.mta.info/developers/developer-data-terms.html#data))
+2. Visualize the trends of different subway card uses. For example, are there peak times for student card use? ([MTA Turnstiles](http://web.mta.info/developers/developer-data-terms.html#data))
+3. Based on building permits and 311 calls, where might building construction be taking place that is not permitted or is out of scope of what has been permitted? ([311 Data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-311-Complaints)) 
+4. Deep dive into Uber and TLC data - Is Uber serving the outer boroughs more than Taxis? Are there differences in peak ride times? ([TLC data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-TLC), [Uber])
+5. What is the density of tobacco and liquor licenses near parks and schools? ([Tobacco and Liquor](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Tobacco-&-Liquor), [Parks and Schools])
 
 # Model the Mayhem
 
-1. Is there a correlation between rental prices and distance to parks or subway stations? Can this be modeled for various neighborhoods? 
-2. Can you quantify how much money Uber is taking from Taxi industry? 
-3. Is Uber making rush hour traffic worse? 
-4. Measure asthma risk by number of asthma discharges in the SPARCS data and build a model based on park access, crime rate, highway length (311 complaints and construction), tree type...
-5. Generate an interactive map of NYC (restricted area possibly, maybe a single subway line) that displays the safety of walking routes around a subway stop: Create an algorithm to calculate the safety score, find all possible routes from a point, map each route by its safety score. 
+1. Is there a correlation between rental prices and distance to parks or subway stations? Can this be modeled for various neighborhoods? ([Zillow rents](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Zillow-Rents), [Distances])
+2. Can you quantify how much money Uber is taking from Taxi industry? ([TLC data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-TLC), [Uber])
+3. Is Uber making rush hour traffic worse? ([Uber],[Rush Hour data])
+4. Measure asthma risk by number of asthma discharges in the SPARCS data and build a model based on park access, crime rate, highway length, 311 complaints, construction, tree type...([SPARCS](https://github.com/WiMLDS/smart_cities/wiki/Doc:-SPARCS),[Park Access], [Crime Rate](https://github.com/WiMLDS/smart_cities/wiki/Doc:-NYPD-Crime-Stats), [Highway lengths](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Highway-Lengths), [311 Complaints](https://github.com/WiMLDS/smart_cities/wiki/Doc:-311-Complaints), [Construction], [Tree Data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Tree-Census))
+5. Generate an interactive map of NYC (restricted area possibly, maybe a single subway line) that displays the safety of walking routes around a subway stop: Create an algorithm to calculate the safety score, find all possible routes from a point, map each route by its safety score. ([Crime Data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-NYPD-Crime-Stats), [Subway Map])
 
 # Clean the Chaos
 
-1. Build a Craigslist scraper to collect rental price and location data. Time permitting, explore and visualize the results. 
-2. Geocode crime data - can you find the overlap of zipcodes and precincts? 
-3. Clean and find anomolies in the TLC data set. Are there: Unrealistic fares? Unrealistic travel speeds? Wrong GPS coordinates? Long distance rides to other major cities disguised as taxi rides? 
+1. Build a Craigslist scraper to collect rental price and location data. Time permitting, explore and visualize the results. ([Craigslist apts](https://newyork.craigslist.org/search/aap))
+2. Geocode crime data - can you find the overlap of zipcodes and precincts? ([Crime Data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-NYPD-Crime-Stats), [Map stuff])
+3. Clean and find anomolies in the TLC data set. Are there: Unrealistic fares? Unrealistic travel speeds? Wrong GPS coordinates? Long distance rides to other major cities disguised as taxi rides? ([TLC data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-TLC))
