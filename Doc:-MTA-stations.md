@@ -16,53 +16,27 @@ Station_Longitude   |   Float
 Route1   |   String Subway line 
 Route2   |   String Subway line 
 Route3   |   String Subway line 
-Route3   |   String Subway line 
-Route3   |   String Subway line 
-Route3   |   String Subway line 
-Route4	STRING	NULLABLE	
-Describe this field...
-Route5	STRING	NULLABLE	
-Describe this field...
-Route6	STRING	NULLABLE	
-Describe this field...
-Route7	STRING	NULLABLE	
-Describe this field...
-Route8	INTEGER	NULLABLE	
-Describe this field...
-Route9	INTEGER	NULLABLE	
-Describe this field...
-Route10	INTEGER	NULLABLE	
-Describe this field...
-Route11	INTEGER	NULLABLE	
-Describe this field...
-Entrance_Type	STRING	NULLABLE	
-Describe this field...
-Entry	BOOLEAN	NULLABLE	
-Describe this field...
-Exit_Only	BOOLEAN	NULLABLE	
-Describe this field...
-Vending	BOOLEAN	NULLABLE	
-Describe this field...
-Staffing	STRING	NULLABLE	
-Describe this field...
-Staff_Hours	STRING	NULLABLE	
-Describe this field...
-ADA	BOOLEAN	NULLABLE	
-Describe this field...
-ADA_Notes	STRING	NULLABLE	
-Describe this field...
-Free_Crossover	BOOLEAN	NULLABLE	
-Describe this field...
-North_South_Street	STRING	NULLABLE	
-Describe this field...
-East_West_Street	STRING	NULLABLE	
-Describe this field...
-Corner	STRING	NULLABLE	
-Describe this field...
-Entrance_Latitude	FLOAT	NULLABLE	
-Describe this field...
-Entrance_Longitude	FLOAT	NULLABLE	
-Describe this field...
-Station_Location	STRING	NULLABLE	
-Describe this field...
-Entrance_Location	STRING
+Route4   |   String Subway line 
+Route5   |   String Subway line 
+Route6   |   String Subway line 
+Route7 |   String Subway line 
+Route8  |   String Subway line 
+Route9  |   String Subway line 
+Route10   |   String Subway line 
+Route11  |   String Subway line 
+Entrance_Type  |   String 
+Entry  |	BOOLEAN	Exit/Entrance, only Entrance	
+Exit_Only  |	BOOLEAN	
+Vending  |	BOOLEAN	
+Staffing  |	BOOLEAN	
+Staff_Hours     |	String
+ADA    |	BOOLEAN compliance with the Americans with Disabilities Act 
+ADA_Notes    |	String compliance with the Americans with Disabilities Act details
+Free_Crossover    |	String
+North_South_Street    |	String
+East_West_Street    |	String
+Corner    |	String	
+Entrance_Latitude    |	Float (degrees)
+Entrance_Longitude    |	Float (degrees)
+Station_Location    |	String Lat-Long pair
+Entrance_Location    |	String Lat-Long pair
