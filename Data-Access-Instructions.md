@@ -1,4 +1,4 @@
-We have stored all the data on Google Cloud and will be using Google's BigQuery platform to access and download the data to our local machines using [SQL](https://www.w3schools.com/sql/) commands. The data is stored as tables in one of two databases:
+We have stored all the data on Google Cloud and will be using Google's BigQuery platform to access and download the data to our local machines using [SQL](https://www.w3schools.com/sql/) commands (BigQuery SQL reference can be found [here](https://cloud.google.com/bigquery/docs/reference/standard-sql/)). The data is stored as tables in one of two databases:
 * smart_cities_data, or
 * bigquery-public-data.new_york
 
@@ -20,7 +20,13 @@ df = read_gbq(query=sample_query, project_id=project, dialect='standard')
 ```
 ## R
 To access the data through R, you will first need to:
-* Install the package [bigrquery](https://github.com/rstats-db/bigrquery)
+* Install the package [bigrquery](https://github.com/rstats-db/bigrquery) from GitHub using the command: 
+
+```R
+# install.packages('devtools')
+devtools::install_github("rstats-db/bigrquery")
+
+```
 
 To count the number of trips by month from the TLC Yellow Taxi data from 2015 and download it to your computer you can use the code:
 ```R
