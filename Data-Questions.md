@@ -5,11 +5,10 @@ In parenthesis, we've provided a link to a suggested dataset that you can use to
 
 # Describe the Dents
 
-1. What subway stations/lines are the most used? What are their peaktimes? ([MTA Turnstiles](http://web.mta.info/developers/developer-data-terms.html#data))
-2. Visualize the trends of different subway card uses. For example, are there peak times for student card use? ([MTA Turnstiles](http://web.mta.info/developers/developer-data-terms.html#data))
-3. Based on building permits and 311 calls, where might building construction be taking place that is not permitted or is out of scope of what has been permitted? ([311 Data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-311-Complaints)) 
-4. Deep dive into Uber and TLC data - Is Uber serving the outer boroughs more than Taxis? Are there differences in peak ride times? ([TLC data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-TLC), [Uber])
-5. What is the density of tobacco and liquor licenses near parks and schools? ([Tobacco and Liquor](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Tobacco-&-Liquor), [Parks and Schools])
+1. Visualize the trends of different subway card uses. For example, are there peak times for student card use? ([MTA Turnstiles](http://web.mta.info/developers/developer-data-terms.html#data))
+2. Based on building permits and 311 calls, where might building construction be taking place that is not permitted or is out of scope of what has been permitted? ([311 Data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-311-Complaints)) 
+3. Deep dive into Uber and TLC data - Is Uber serving the outer boroughs more than Taxis? Are there differences in peak ride times? ([TLC data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-TLC), [Uber])
+4. What is the density of tobacco and liquor licenses near parks and schools? ([Tobacco and Liquor](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Tobacco-&-Liquor), [Parks and Schools])
 
 # Model the Mayhem
 
@@ -21,7 +20,6 @@ In parenthesis, we've provided a link to a suggested dataset that you can use to
 
 # Clean the Chaos
 
-1. Build a Craigslist scraper to collect rental price and location data. Time permitting, explore and visualize the results. ([Craigslist apts](https://newyork.craigslist.org/search/aap))
-2. Geocode crime data - can you find the overlap of zipcodes and precincts? ([Crime Data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-NYPD-Crime-Stats), [Map stuff])
-3. Clean and find anomolies in the TLC data set. Are there: Unrealistic fares? Unrealistic travel speeds? Wrong GPS coordinates? Long distance rides to other major cities disguised as taxi rides? ([TLC data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-TLC))
-4. Clean and analyze turnstile data provided by the MTA. What is the popularity of stations by time of day? By time of year? Are there any interesting blips in the data? ([MTA](http://web.mta.info/developers/developer-data-terms.html#data))
+1. Geocode crime data - can you find the overlap of zipcodes and precincts? ([Crime Data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-NYPD-Crime-Stats), [Map stuff])
+2. Clean and find anomolies in the TLC data set. Are there: Unrealistic fares? Unrealistic travel speeds? Wrong GPS coordinates? Long distance rides to other major cities disguised as taxi rides? ([TLC data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-TLC))
+3. Clean and analyze turnstile data provided by the MTA. What is the popularity of stations by time of day? By time of year? Are there any interesting blips in the data? ([MTA](http://web.mta.info/developers/developer-data-terms.html#data))
