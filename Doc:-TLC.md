@@ -85,7 +85,7 @@ imp_surcharge  | Float $0.30 improvement surcharge assessed on hailed trips at t
 
 
 # TLC VFH Trip Data 
-More information on the VFH data is available on the fiveThirtyEight github repository, togwther with Uber data form 2014.
+More information on the VFH data is available on this [fiveThirtyEight github repository](https://github.com/fivethirtyeight/uber-tlc-foil-response/tree/63bb878b76f47f69b4527d50af57aac26dead983), togwther with Uber data form 2014.
 
 ***
 Table path:
