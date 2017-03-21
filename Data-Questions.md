@@ -24,3 +24,4 @@ In parenthesis, we've provided a link to a suggested dataset that you can use to
 1. Build a Craigslist scraper to collect rental price and location data. Time permitting, explore and visualize the results. ([Craigslist apts](https://newyork.craigslist.org/search/aap))
 2. Geocode crime data - can you find the overlap of zipcodes and precincts? ([Crime Data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-NYPD-Crime-Stats), [Map stuff])
 3. Clean and find anomolies in the TLC data set. Are there: Unrealistic fares? Unrealistic travel speeds? Wrong GPS coordinates? Long distance rides to other major cities disguised as taxi rides? ([TLC data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-TLC))
+4. Clean and analyze turnstile data provided by the MTA. What is the popularity of stations by time of day? By time of year? Are there any interesting blips in the data? ()
