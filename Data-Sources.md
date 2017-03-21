@@ -66,7 +66,7 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
 [Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-NYPD-Crime-Stats.md)]
     * ``` `smart_cities_data.NYPC_crime_stats_2000_2015` ``` 
 
-+ MTA stations [[Source](https://data.ny.gov/Transportation/NYC-Transit-Subway-Entrance-And-Exit-Data/i9wp-a4ja/data), Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-MTA-stations.md)]
++ MTA stations [[Source](https://data.ny.gov/Transportation/NYC-Transit-Subway-Entrance-And-Exit-Data/i9wp-a4ja/data), [Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-MTA-stations.md)]
     * ``` `smart_cities_data.smart_cities_data.NYC_MTA_stations` ```
 
 
