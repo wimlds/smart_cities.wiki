@@ -49,7 +49,7 @@ total_amount	| Float	 	The total amount charged to passengers. Does not include 
 imp_surcharge	| Float	 	$0.30 improvement surcharge assessed trips at the flag drop. The improvement surcharge began being levied in 2015.
 
 
-# TLC Yellow Taxi Trip Data 
+# TLC Green Taxi Trip Data 
 
 ***
 Table path:
@@ -85,7 +85,7 @@ trip_type  | Integer 		A code indicating whether the trip was a street-hail or a
 imp_surcharge  | Float $0.30 improvement surcharge assessed on hailed trips at the flag drop. The improvement surcharge began being levied in 2015. 
 
 
-# TLC Yellow Taxi Trip Data 
+# TLC VFH Trip Data 
 
 ***
 Table path:
