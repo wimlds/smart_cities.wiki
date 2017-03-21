@@ -8,7 +8,6 @@ Table path:
 
 Column Name | Explanation
 -----------|------------
-
 ZIPCODE	| Integer	
 COUNTY	| String, county name 
 CTY_FIPS | Integer,  Federal Information Processing Standards code
