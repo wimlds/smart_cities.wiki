@@ -7,8 +7,8 @@ drop-off locations, trip distances, itemized fares (recorded through
 meters installed in each taxi), and
 driver-reported passenger counts, tips and payment info, and several other pieces of information.  
 The vehicles-for-higher (VFH) data (available for 2015 and 2016) contains fewer pieces of information and does not contain latitude-longitude pickup and drop-off location, but only a location id.
-The data sets are divided by vehicle type (yellow, green cab, or VFH) and by year.
 
+The data are organized in separate files by vehicle type (yellow, green cab, or VFH) and by year.
 Be careful as these datasets are extremely large! The green taxis data are the smallest with Millions of rows each year, each of the VFH datasets has about 60Million, and each year of the Yellow taxis data contains 1-200Million rows.
 
 # TLC Yellow Taxi Trip Data 
