@@ -1,12 +1,12 @@
 The New York TLC taxi data set is a public
 data set provided by the [Taxi and Limousine Commission](http://www.nyc.gov/html/tlc/html/home/home.shtml) (TLC). 
 It includes trip records from all trips completed in
-*yellow* and *green* taxis in New York City.  Data are available for the year 2009-2016 for the yellow cabs, 2013-16 for the green taxis. Each trip record
+*yellow* and *green* taxis in New York City.  Data are available for the year 2009-2016 for the *yellow*, 2013-16 for the *green* taxis. Each trip record
 contains pick-up and drop-off time, pick-up and
 drop-off locations, trip distances, itemized fares (recorded through
 meters installed in each taxi), and
 driver-reported passenger counts, tips and payment info, and several other pieces of information.  
-The vehicles-for-higher (VFH) data, available for 2015 and 2016, contains fewer variables and does not contain latitude-longitude pickup and drop-off location, but only a location id.
+The vehicles-for-higher (*VFH*) data, available for 2015 and 2016, contains fewer variables and does not contain latitude-longitude pickup and drop-off location, but only a location id.
 
 The data are organized in separate files by vehicle type (yellow, green cab, or VFH) and by year.
 Be careful as these datasets are extremely large! The *green* taxi data are the smallest with millions of rows each year (one row per ride), each of the *VFH* datasets has about 60 million rows, and each year of *yellow* taxi data contains 100-200 million rows.
