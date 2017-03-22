@@ -72,7 +72,7 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
 
 + [MTA Turnsiles](http://web.mta.info/developers/developer-data-terms.html#data) will be used for the cleaning track and is not available via SQL. It can be downloaded directly from source. 
 
-+ Uber data available through [this](https://github.com/fivethirtyeight/uber-tlc-foil-response/tree/63bb878b76f47f69b4527d50af57aac26dead983) fiveThurtyEight repo.
++ Uber data available through [this](https://github.com/fivethirtyeight/uber-tlc-foil-response/tree/63bb878b76f47f69b4527d50af57aac26dead983) fiveThirtyEight repo.
 
 + Shape files - some shapefiles and geojson files are collected in this repository. [Here](https://github.com/WiMLDS/smart_cities/blob/master/UsingShapeFiles.ipynb) is a quick tutorial on how to use them:
     * [NYC Park Properties](https://github.com/WiMLDS/smart_cities/blob/master/NYC_shapefiles/Parks%20Properties.geojson)
