@@ -82,4 +82,5 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
     * [NYC Boroughs](https://github.com/WiMLDS/smart_cities/blob/master/NYC_shapefiles/Borough%20Boundaries.geojson)
     * [NYC ZIPcodes](https://github.com/WiMLDS/smart_cities/blob/master/NYC_shapefiles/ZIP_CODE_040114.zip)
     * [NYC 2000 census tracts](https://github.com/WiMLDS/smart_cities/blob/master/NYC_shapefiles/nyct2000wi_17a.zip)
-   * [NYC 2010 census tracts](https://github.com/WiMLDS/smart_cities/blob/master/NYC_shapefiles/nyct2010_17a.zip)
+    * [NYC 2010 census tracts](https://github.com/WiMLDS/smart_cities/blob/master/NYC_shapefiles/nyct2010_17a.zip)
+    * [NYC schools] (https://github.com/WiMLDS/smart_cities/blob/master/NYC_shapefiles/Public_School_Locations.zip)
