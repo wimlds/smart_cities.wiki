@@ -12,7 +12,7 @@ In parenthesis, we've provided a link to a suggested dataset that you can use to
 
 # Model the Mayhem
 
-1. Is there a correlation between rental prices and distance to parks or subway stations? Can this be modeled for various neighborhoods? ([Zillow rents](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Zillow-Rents), [Distances])
+1. Is there a correlation between rental prices and distance to parks or subway stations? Can this be modeled for various neighborhoods? ([Zillow rents](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Zillow-Rents), [Distances to Parks (to be calculated)](https://github.com/WiMLDS/smart_cities/blob/master/NYC_shapefiles/Parks%20Properties.geojson))
 2. Can you quantify how much money Uber is taking from Taxi industry? ([TLC data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-TLC), [Uber](https://github.com/fivethirtyeight/uber-tlc-foil-response/tree/63bb878b76f47f69b4527d50af57aac26dead983))
 3. Is Uber making rush hour traffic worse? ([Uber](https://github.com/fivethirtyeight/uber-tlc-foil-response/tree/63bb878b76f47f69b4527d50af57aac26dead983),[Rush Hour data])
 4. Measure asthma risk by number of asthma discharges in the SPARCS data and build a model based on park access, crime rate, highway length, 311 complaints, construction, tree type...([SPARCS](https://github.com/WiMLDS/smart_cities/wiki/Doc:-SPARCS),[Park Access](https://github.com/WiMLDS/smart_cities/blob/master/NYC_shapefiles/Parks%20Properties.geojson), 
