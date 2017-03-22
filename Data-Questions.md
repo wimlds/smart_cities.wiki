@@ -7,7 +7,7 @@ In parenthesis, we've provided a link to a suggested dataset that you can use to
 
 1. Visualize the trends of different subway card uses. For example, are there peak times for student card use? ([MTA Turnstiles](http://web.mta.info/developers/developer-data-terms.html#data))
 2. Based on building permits and 311 calls, where might building construction be taking place that is not permitted or is out of scope of what has been permitted? ([311 Data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-311-Complaints)) 
-3. Deep dive into Uber and TLC data - Is Uber serving the outer boroughs more than Taxis? Are there differences in peak ride times? ([TLC data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-TLC), [Uber](https://github.com/fivethirtyeight/uber-tlc-foil-response/tree/63bb878b76f47f69b4527d50af57aac26dead983))
+3. Deep dive into Uber and TLC data - Is Uber serving the outer boroughs more than Taxis? Are there differences in peak ride times? ([TLC data](https://github.com/WiMLDS/smart_cities/wiki/Doc:-TLC), [Uber](https://github.com/fivethirtyeight/uber-tlc-foil-response/tree/63bb878b76f47f69b4527d50af57aac26dead983)
 4. What is the density of tobacco and liquor licenses near parks and schools? ([Tobacco and Liquor](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Tobacco-&-Liquor), [Parks](https://github.com/WiMLDS/smart_cities/blob/master/NYC_shapefiles/Parks%20Properties.geojson)  and [Schools](https://github.com/WiMLDS/smart_cities/blob/master/NYC_shapefiles/Public_School_Locations.zip)))
 
 # Model the Mayhem
