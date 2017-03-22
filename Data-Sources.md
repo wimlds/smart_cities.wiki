@@ -66,13 +66,13 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
 [Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-NYPD-Crime-Stats.md)]
     * ``` `smart_cities_data.NYPC_crime_stats_2000_2015` ``` 
 
-+ Park Inspections [[Source](https://data.cityofnewyork.us/Housing-Development/Parks-Inspections-data/t9jy-gfev),[Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Park-Inspectons.md)]
++ Park Inspections [[Source](https://data.cityofnewyork.us/Housing-Development/Parks-Inspections-data/t9jy-gfev),[Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Park-Inspections.md)]
     * ``` `smart_cities_data.park_inspections` ```
 
 + MTA stations [[Source](https://data.ny.gov/Transportation/NYC-Transit-Subway-Entrance-And-Exit-Data/i9wp-a4ja/data), [Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-MTA-stations.md)]
     * ``` `smart_cities_data.smart_cities_data.NYC_MTA_stations` ```
 
-+ [MTA Turnsiles](http://web.mta.info/developers/developer-data-terms.html#data) will be used for the cleaning track and is not available via SQL. It can be downloaded directly from source. 
++ [MTA Turnsiles](http://web.mta.info/developers/developer-data-terms.html#data) will be used for the cleaning track and is not available via SQL. It can be downloaded directly from the source. 
 
 + Uber data available through [this](https://github.com/fivethirtyeight/uber-tlc-foil-response/tree/63bb878b76f47f69b4527d50af57aac26dead983) fiveThirtyEight repo.
 
