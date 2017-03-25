@@ -4,7 +4,7 @@ Location of MTA sation in NYC. Released by the Metropolitan Transportation Autho
 
 Shape: 1,868 rows, 32 columns
 
-Table path: ``` `smart_cities_data.mit_streetscore` ```
+Table path: ``` `smart_cities_data.smart_cities_data.NYC_MTA_stations` ```
 
 Column Name | Explanation
 -----------|------------
