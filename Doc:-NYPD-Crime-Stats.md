@@ -8,7 +8,7 @@ We aggregated the Felony and Misdemeanor data tables and organized them in a csv
 ***
 
 Table path:
-* ``` `smart_cities_data.NYPC_crime_stats_2000_2015` ``` 
+* ``` `smart_cities_data.NYPD_crime_stats_2000_2015` ``` 
 
 
 Column Name | Explanation
