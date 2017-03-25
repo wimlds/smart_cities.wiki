@@ -70,7 +70,7 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
     * ``` `smart_cities_data.park_inspections` ```
 
 + MTA stations [[Source](https://data.ny.gov/Transportation/NYC-Transit-Subway-Entrance-And-Exit-Data/i9wp-a4ja/data), [Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-MTA-stations.md)]
-    * ``` `smart_cities_data.smart_cities_data.NYC_MTA_stations` ```
+    * ``` `smart_cities_data.NYC_MTA_stations` ```
 
 + [MTA Turnsiles](http://web.mta.info/developers/developer-data-terms.html#data) will be used for the cleaning track and is not available via SQL. It can be downloaded directly from the source. 
 
