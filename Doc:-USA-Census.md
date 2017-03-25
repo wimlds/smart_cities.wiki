@@ -7,21 +7,21 @@ For convenience, since the AFF website is rather confusing due largely to the tr
 ***
 
 Table paths: 
-* ``` `smart_cities_data.census00NYC` ``` 
+* ``` `smart_cities_data.census00` ``` 
     * Shape: 2,217 rows, 219 columns
-* ``` `smart_cities_data.census10NYC` ``` 
+* ``` `smart_cities_data.census10` ``` 
     * Shape: 2,168 rows, 133 columns
-* ``` `smart_cities_data.IncomeCensus00NYC` ``` 
+* ``` `smart_cities_data.IncomeCensus00` ``` 
     * Shape: 2,217 rows, 198 columns
-* ``` `smart_cities_data.IncomeCensus10NYC` ``` 
+* ``` `smart_cities_data.IncomeCensus10` ``` 
     * Shape: 2,168 rows, 147 columns
 
 Instead of listing the many columns and their description here we also uploaded the metadata files that accompany the data files downloaded from the [AFF](https://factfinder.census.gov/) site:
 
 Table paths: 
-* ``` `smart_cities_data.census00NYC_metadata` ``` 
+* ``` `smart_cities_data.census00_metadata` ``` 
     * Shape: 217 rows, 2 columns
-* ``` `smart_cities_data.census10NYC_metadata` ``` 
+* ``` `smart_cities_data.census10_metadata` ``` 
     * Shape: 533 rows, 3 columns
 * ``` `smart_cities_data.IncomeCensus00NYC_metadata` ``` 
     * Shape: 195 rows, 2 columns
