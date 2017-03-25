@@ -23,9 +23,9 @@ Table paths:
     * Shape: 217 rows, 2 columns
 * ``` `smart_cities_data.census10_metadata` ``` 
     * Shape: 533 rows, 3 columns
-* ``` `smart_cities_data.IncomeCensus00NYC_metadata` ``` 
+* ``` `smart_cities_data.IncomeCensus00_metadata` ``` 
     * Shape: 195 rows, 2 columns
-* ``` `smart_cities_data.IncomeCensus10NYC_metadata` ``` 
+* ``` `smart_cities_data.IncomeCensus10_metadata` ``` 
     * Shape: 375 rows, 2 columns
 
 
