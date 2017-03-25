@@ -64,7 +64,7 @@ Here is a list of the data sets we'll be using for the hack day. In the bullet p
 
 + NYPD Crime Statistics [[Source](http://www.nyc.gov/html/nypd/html/analysis_and_planning/historical_nyc_crime_data.shtml), 
 [Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-NYPD-Crime-Stats.md)]
-    * ``` `smart_cities_data.NYPC_crime_stats_2000_2015` ``` 
+    * ``` `smart_cities_data.NYPD_crime_stats_2000_2015` ``` 
 
 + Park Inspections [[Source](https://data.cityofnewyork.us/Housing-Development/Parks-Inspections-data/t9jy-gfev), [Documentation](https://github.com/WiMLDS/smart_cities/wiki/Doc:-Park-Inspections.md)]
     * ``` `smart_cities_data.park_inspections` ```
